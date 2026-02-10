@@ -1,6 +1,34 @@
-<mat-toolbar class="menu-toolbar">
-  <span><a routerLink="inicio"><img src="/img/logo.png" alt="logo da loja L Games" class="menu-logo"></a></span>
-  <span class="menu-item"><a routerLink="inicio">Produtos</a></span>
-  <span class="example-spacer"></span>
-  <span class="menu-item"><a routerLink="login">Login</a></span>
-</mat-toolbar>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    
+    <a class="navbar-brand d-flex align-items-center" routerLink="/painel-principal">
+    <img
+    src="/img/logo.png"
+    alt="Logo da L Games"
+    class="menu-logo me-2"
+    />      
+    </a>
+        
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/painel-principal">
+          Produtos
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/cadastro-produto">
+          Cadastro
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/login">
+          Login
+        </a>
+      </li>
+    </ul>
+
+  </div>
+</nav>
+

@@ -1,0 +1,32 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "produto": "Grand Theft Auto V",
+      "descricao": "Domine Los Santos",
+      "foto": "jogo1.png",
+      "preco": 60.00
+    },
+    {
+      "id": 2,
+      "produto": "EA Sports FC 26",
+      "descricao": "Mostre seu futebol",
+      "foto": "jogo2.png",
+      "preco": 349.90
+    },
+     {
+      "id": 3,
+      "produto": "Street Fighter 6",
+      "descricao": "Desafie seus limites",
+      "foto": "jogo3.png",
+      "preco": 191.00
+    },
+    {
+      "id": 4,
+      "produto": "Call of Duty",
+      "descricao": "Supere seus reflexos",
+      "foto": "jogo4.png",
+      "preco": 339.00
+    }    
+  ]
+}

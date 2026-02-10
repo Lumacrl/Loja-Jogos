@@ -1,3 +1,7 @@
+import { CommonModule } from '@angular/common';
+import { HttpClientModule } from '@angular/common/http';
+import { FormsModule } from '@angular/forms';
+
 /* Importações Angular Material */
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
@@ -16,6 +20,8 @@ import { Inicio } from './inicio/inicio';
 import { Login } from './login/login';
 import { Menu } from './menu/menu';
 import { Rodape } from './rodape/rodape';
+import { PainelPrincipal } from './painel-principal/painel-principal';
+import { CadastroProduto } from './cadastro-produto/cadastro-produto';
 
 @NgModule({
   declarations: [
@@ -23,11 +29,18 @@ import { Rodape } from './rodape/rodape';
     Inicio,
     Login,
     Menu,
-    Rodape
+    Rodape      
   ],
+
   imports: [
     BrowserModule,
+    CommonModule,
     AppRoutingModule,
+    HttpClientModule,
+    FormsModule,
+
+    CadastroProduto,
+    PainelPrincipal,
 
     MatButtonModule,
     MatCardModule,
